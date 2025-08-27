@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.isi {
+    margin: 0 auto;
+}
+
+.header {
+    background: #000088;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+}
+
+.judul_header {
+    color: white;
+    font-weight: bold;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.isi_konten_kiri {
+    width: 70%;
+    text-align: justify;
+    padding-right: 20px;
+}
+
+.foto {
+    height: 150px;
+    width: 150px;
+    float: left;
+    margin: 0 15px 10px 0;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+.nama {
+    margin-bottom: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+}
+
+.tentang p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.isi_konten_kanan {
+    width: 25%;
+    text-align: center;
+}
+
+.foto_kanan {
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.instagram a {
+    text-decoration: none;
+    color: blue;
+}
+
+.footer {
+    background: #000088;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
